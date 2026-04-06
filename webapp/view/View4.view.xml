@@ -1,0 +1,22 @@
+<mvc:View
+    controllerName="demo.practice.practice.controller.View4"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <VBox class="sapUiSmallMargin" width="20rem">
+    <Title text="show/hide password toggle" class="sapUismallMarginBottom"/>
+
+    <Input
+        id="passwordInput"
+        value="{/password}"
+        type="{/inputType}"
+        placeholder="Enter password"/>
+
+    <Button
+        text="{/buttonText}"
+        type="Emphasized"
+    
+        press="onTogglePassword"
+        class="sapUiSmallMarginTop"/>
+    </VBox>
+
+</mvc:View>

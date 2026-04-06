@@ -1,0 +1,9 @@
+<mvc:View
+    controllerName="demo.practice.practice.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <App id="app">
+    </App>
+
+</mvc:View>

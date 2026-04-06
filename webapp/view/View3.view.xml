@@ -1,0 +1,32 @@
+<mvc:View
+    controllerName="demo.practice.practice.controller.View3"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="page3" title="Input Validation">
+        <content>
+            <VBox
+                id="mainVBox3"
+                class="sapUiSmallMargin">
+
+                <Title 
+                    id="title3"
+                    text="Max Length Validation"
+                    class="sapUiSmallMarginBottom"/>
+
+                <Input
+                    id="inputField3"
+                    value="{/inputText}"
+                    liveChange="onLiveChange"
+                    placeholder="max 10 characters"/>
+
+                <Text 
+                    id="lengthText"
+                    text="Length: {/length}"
+                    class="sapUiSmallMarginTop"/>
+
+            </VBox>
+        </content>
+    </Page>
+
+</mvc:View>

@@ -1,0 +1,22 @@
+<mvc:View
+    controllerName="demo.practice.practice.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <VBox class="sapUiSmallMargin" width="20rem">
+    <Title text="Button Enable/Disable Based on Input" class="sapUismallMarginBottom"/>
+
+    <Input
+        id="inputField"
+        placeholder="Enter Text"
+        liveChange="onInputChange"/>
+
+    <Button
+        id="submitButton"
+        text="Submit"
+        type="Emphasized"
+        enabled="false"
+        press="onSubmit"
+        class="sapUiSmallMarginTop"/>
+    </VBox>
+
+</mvc:View>

@@ -1,0 +1,33 @@
+sap.ui.define([
+    "sap/ui/core/mvc/Controller",
+    "sap/ui/model/json/JSONModel",   // ✅ ADD THIS
+    "sap/m/MessageToast"
+], function (Controller, JSONModel, MessageToast) {  // ✅ FIX PARAM ORDER
+    "use strict";
+
+    return Controller.extend("demo.practice.practice.controller.View4", {
+
+        onInit: function () {
+            var oModel = new JSONModel({
+                password: "",
+                inputType: "Password",
+                buttonText: "Show password"
+            });
+            this.getView().setModel(oModel);
+        },
+
+        onTogglePassword: function () {
+            var oModel = this.getView().getModel();
+            var sCurrentType = oModel.getProperty("/inputType");
+
+            if (sCurrentType === "Password") {
+                oModel.setProperty("/inputType", "Text");
+                oModel.setProperty("/buttonText", "Hide Password");
+            } else {
+                oModel.setProperty("/inputType", "Password");
+                oModel.setProperty("/buttonText", "Show password");
+            }
+        }
+
+    });
+});

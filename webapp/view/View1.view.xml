@@ -1,0 +1,30 @@
+<mvc:View 
+    controllerName="demo.practice.practice.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page id="page" title="{i18n>title}">
+        <content>
+            <VBox 
+                id="mainVBox"
+                class="sapUiSmallMargin"
+                justifyContent="Center"
+                alignItems="Center">
+                
+                <Title 
+                    id="titleText"
+                    text="Dynamic Button Text Binding" 
+                    class="sapUiSmallMarginBottom"/>
+
+                <Button
+                    id="dynamicButton"
+                    text="{/buttonText}"
+                    type="Emphasized"
+                    press="onButtonPress"
+                    width="12rem"/>
+                    
+            </VBox>
+        </content>
+    </Page>
+
+</mvc:View>
